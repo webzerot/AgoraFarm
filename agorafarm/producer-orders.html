@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pending orders | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="producer-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="producer-dashboard.html">Dashboard</a></li>
+      <li><a href="producer-orders.html" aria-current="page">Pending orders</a></li>
+      <li><a href="producer-products.html">My products</a></li>
+      <li><a href="producer-history.html">Order history</a></li>
+      <li><a href="producer-profile.html">Farm profile</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>Pending orders</h1>
+    <p>Prepare the items and then mark the order as ready so a transporter can pick it up.</p>
+
+    <div class="main_border">
+      <h2>Order #1044 <span class="status_tag status_pending">Pending</span></h2>
+      <p>Member: Maria G. - Delivery date: 20 Nov 2026</p>
+      <ul>
+        <li>Tomatoes - 3 kg</li>
+        <li>Cucumbers - 2 kg</li>
+      </ul>
+      <p class="price_text">Total: &euro;14.60 (pay on delivery)</p>
+      <form action="#" method="post">
+        <button class="main_btn" type="submit" aria-label="Mark as ready - order #1044">Mark as ready</button>
+      </form>
+    </div>
+
+    <div class="main_border">
+      <h2>Order #1045 <span class="status_tag status_pending">Pending</span></h2>
+      <p>Member: Nikos P. - Delivery date: 21 Nov 2026</p>
+      <ul>
+        <li>Peaches - 2 kg</li>
+        <li>Tomatoes - 1 kg</li>
+      </ul>
+      <p class="price_text">Total: &euro;9.20 (pay on delivery)</p>
+      <form action="#" method="post">
+        <button class="main_btn" type="submit" aria-label="Mark as ready - order #1045">Mark as ready</button>
+      </form>
+    </div>
+
+    <h2>Ready - waiting for a transporter</h2>
+    <div class="main_border">
+      <h3>Order #1042 <span class="status_tag status_ready">Ready</span></h3>
+      <p>Member: Maria G. - 2 items - &euro;14.60</p>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

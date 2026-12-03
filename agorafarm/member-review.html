@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write a review | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="member-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="member-dashboard.html">Home</a></li>
+      <li><a href="member-producers.html">Producers</a></li>
+      <li><a href="member-products.html">Products</a></li>
+      <li><a href="member-map.html">Map</a></li>
+      <li><a href="member-favorites.html">Favourites</a></li>
+      <li><a href="member-orders.html">My orders</a></li>
+      <li><a href="member-account.html">Account</a></li>
+      <li><a href="member-cart.html">Basket</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<p class="breadcrumb_text"><a href="member-orders.html">My orders</a> &gt; Write a review</p>
+    <h1>Review Pieria Honey Co.</h1>
+    <p>You can write this review because you ordered from this producer (order #1031).</p>
+
+    <div class="main_border">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your rating</legend>
+          <label class="option_label"><input type="radio" name="rating" value="5" required> 5 - Excellent</label>
+          <label class="option_label"><input type="radio" name="rating" value="4"> 4 - Good</label>
+          <label class="option_label"><input type="radio" name="rating" value="3"> 3 - Average</label>
+          <label class="option_label"><input type="radio" name="rating" value="2"> 2 - Poor</label>
+          <label class="option_label"><input type="radio" name="rating" value="1"> 1 - Very poor</label>
+        </fieldset>
+
+        <label for="title">Review title</label>
+        <input type="text" id="title" name="title" maxlength="80" required>
+
+        <label for="comment">Your review</label>
+        <textarea id="comment" name="comment" rows="5" required></textarea>
+
+        <button class="main_btn" type="submit">Submit review</button>
+        <a class="outline_btn" href="member-orders.html">Cancel</a>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

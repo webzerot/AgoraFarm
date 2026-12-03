@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producer dashboard | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="producer-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="producer-dashboard.html" aria-current="page">Dashboard</a></li>
+      <li><a href="producer-orders.html">Pending orders</a></li>
+      <li><a href="producer-products.html">My products</a></li>
+      <li><a href="producer-history.html">Order history</a></li>
+      <li><a href="producer-profile.html">Farm profile</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>Papadopoulos Family Farm</h1>
+
+    <div class="stats_container">
+      <div class="main_border"><span class="stat_number">3</span> Pending orders</div>
+      <div class="main_border"><span class="stat_number">1</span> Ready for pickup</div>
+      <div class="main_border"><span class="stat_number">12</span> Products</div>
+      <div class="main_border"><span class="stat_number">4.8</span> Average rating</div>
+    </div>
+
+    <h2>Pending orders</h2>
+    <div class="table_wrapper">
+      <table>
+        <caption>Orders waiting to be prepared</caption>
+        <thead>
+          <tr>
+            <th scope="col">Order</th>
+            <th scope="col">Member</th>
+            <th scope="col">Delivery date</th>
+            <th scope="col">Total</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1044</td><td>Maria G.</td><td>20 Nov 2026</td><td>&euro;14.60</td>
+            <td><form class="inline_form" action="#" method="post"><button class="main_btn" type="submit" aria-label="Mark as ready - order #1044">Mark as ready</button></form></td>
+          </tr>
+          <tr>
+            <td>#1045</td><td>Nikos P.</td><td>21 Nov 2026</td><td>&euro;9.20</td>
+            <td><form class="inline_form" action="#" method="post"><button class="main_btn" type="submit" aria-label="Mark as ready - order #1045">Mark as ready</button></form></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><a href="producer-orders.html">See all pending orders</a></p>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

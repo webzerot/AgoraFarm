@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="member-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="member-dashboard.html">Home</a></li>
+      <li><a href="member-producers.html">Producers</a></li>
+      <li><a href="member-products.html">Products</a></li>
+      <li><a href="member-map.html">Map</a></li>
+      <li><a href="member-favorites.html">Favourites</a></li>
+      <li><a href="member-orders.html">My orders</a></li>
+      <li><a href="member-account.html" aria-current="page">Account</a></li>
+      <li><a href="member-cart.html">Basket</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>My account</h1>
+
+    <div class="main_border">
+      <h2>Personal details</h2>
+      <form action="#" method="post">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" value="Maria Georgiou" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" value="maria@example.com" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" value="6900000000">
+
+        <label for="address">Delivery address</label>
+        <input type="text" id="address" name="address" value="Egnatia 25, Thessaloniki">
+
+        <button class="main_btn" type="submit">Save changes</button>
+      </form>
+    </div>
+
+    <div class="main_border">
+      <h2>Change password</h2>
+      <form action="#" method="post">
+        <label for="old">Current password</label>
+        <input type="password" id="old" name="old">
+
+        <label for="new">New password <span class="hint_text">(at least 8 characters)</span></label>
+        <input type="password" id="new" name="new" minlength="8">
+
+        <button class="main_btn" type="submit">Change password</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

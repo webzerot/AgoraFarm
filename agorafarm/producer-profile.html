@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farm profile | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="producer-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="producer-dashboard.html">Dashboard</a></li>
+      <li><a href="producer-orders.html">Pending orders</a></li>
+      <li><a href="producer-products.html">My products</a></li>
+      <li><a href="producer-history.html">Order history</a></li>
+      <li><a href="producer-profile.html" aria-current="page">Farm profile</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>Farm profile</h1>
+    <p>This information is shown to members on your producer page and on the map.</p>
+
+    <div class="main_border">
+      <form action="#" method="post">
+        <label for="farm">Farm name</label>
+        <input type="text" id="farm" name="farm" value="Papadopoulos Family Farm" required>
+
+        <label for="about">About the farm</label>
+        <textarea id="about" name="about" rows="4">A family farm near Naoussa growing tomatoes, peppers, cucumbers and peaches.</textarea>
+
+        <label for="address">Farm address</label>
+        <input type="text" id="address" name="address" value="Naoussa, Imathia" required>
+        <p class="hint_text">The address is used to show your farm on the map.</p>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" value="23320 00000">
+
+        <label for="area">Delivery area</label>
+        <input type="text" id="area" name="area" value="Imathia and Thessaloniki">
+
+        <button class="main_btn" type="submit">Save profile</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>
