@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add product | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="producer-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="producer-dashboard.html">Dashboard</a></li>
+      <li><a href="producer-orders.html">Pending orders</a></li>
+      <li><a href="producer-products.html">My products</a></li>
+      <li><a href="producer-history.html">Order history</a></li>
+      <li><a href="producer-profile.html">Farm profile</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<p class="breadcrumb_text"><a href="producer-products.html">My products</a> &gt; Add product</p>
+    <h1>Add a new product</h1>
+
+    <div class="main_border">
+      <form action="#" method="post" enctype="multipart/form-data">
+        <label for="name">Product name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+          <option value="">Choose...</option>
+          <option>Vegetables</option>
+          <option>Fruit</option>
+          <option>Olive oil</option>
+          <option>Honey</option>
+          <option>Dairy</option>
+          <option>Bread</option>
+          <option>Eggs</option>
+        </select>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="4"></textarea>
+
+        <label for="price">Price in euros</label>
+        <input type="number" id="price" name="price" min="0" step="0.01" required>
+
+        <label for="unit">Sold per</label>
+        <select id="unit" name="unit">
+          <option>kg</option>
+          <option>piece</option>
+          <option>jar</option>
+          <option>bottle</option>
+          <option>box</option>
+        </select>
+
+        <label for="stock">Quantity in stock</label>
+        <input type="number" id="stock" name="stock" min="0" required>
+
+        <label for="photo">Photo</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+
+        <label class="option_label"><input type="checkbox" name="available" checked> Show this product to members</label>
+
+        <button class="main_btn" type="submit">Save product</button>
+        <a class="outline_btn" href="producer-products.html">Cancel</a>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

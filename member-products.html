@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="member-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="member-dashboard.html">Home</a></li>
+      <li><a href="member-producers.html">Producers</a></li>
+      <li><a href="member-products.html" aria-current="page">Products</a></li>
+      <li><a href="member-map.html">Map</a></li>
+      <li><a href="member-favorites.html">Favourites</a></li>
+      <li><a href="member-orders.html">My orders</a></li>
+      <li><a href="member-account.html">Account</a></li>
+      <li><a href="member-cart.html">Basket</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>Products</h1>
+    <div class="main_border">
+      <form action="#" method="get">
+        <label for="q">Search products</label>
+        <input type="search" id="q" name="q">
+
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="">All categories</option>
+          <option>Vegetables</option>
+          <option>Fruit</option>
+          <option>Olive oil</option>
+          <option>Honey</option>
+          <option>Dairy</option>
+          <option>Bread</option>
+          <option>Eggs</option>
+        </select>
+
+        <button class="main_btn" type="submit">Search</button>
+      </form>
+    </div>
+
+    <div class="cards_container">
+      <div class="main_border">
+        <img src="images/product-tomatoes.svg" alt="Tomatoes" width="200" height="200">
+        <h2 class="card_title">Tomatoes</h2>
+        <p class="price_text">&euro;2.80 per kg</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Papadopoulos Family Farm</a></p>
+        <form action="#" method="post">
+          <label for="qty-tomatoes">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-tomatoes" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Tomatoes">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-peaches.svg" alt="Peaches" width="200" height="200">
+        <h2 class="card_title">Peaches</h2>
+        <p class="price_text">&euro;3.20 per kg</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Papadopoulos Family Farm</a></p>
+        <form action="#" method="post">
+          <label for="qty-peaches">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-peaches" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Peaches">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-cucumbers.svg" alt="Cucumbers" width="200" height="200">
+        <h2 class="card_title">Cucumbers</h2>
+        <p class="price_text">&euro;1.90 per kg</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Papadopoulos Family Farm</a></p>
+        <form action="#" method="post">
+          <label for="qty-cucumbers">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-cucumbers" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Cucumbers">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-olive-oil.svg" alt="Olive oil 1L" width="200" height="200">
+        <h2 class="card_title">Olive oil 1L</h2>
+        <p class="price_text">&euro;11.50 per bottle</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Halkidiki Olive Grove</a></p>
+        <form action="#" method="post">
+          <label for="qty-olive-oil">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-olive-oil" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Olive oil 1L">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-honey.svg" alt="Thyme honey 450g" width="200" height="200">
+        <h2 class="card_title">Thyme honey 450g</h2>
+        <p class="price_text">&euro;8.90 per jar</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Pieria Honey Co.</a></p>
+        <form action="#" method="post">
+          <label for="qty-honey">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-honey" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Thyme honey 450g">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-feta.svg" alt="Feta cheese 400g" width="200" height="200">
+        <h2 class="card_title">Feta cheese 400g</h2>
+        <p class="price_text">&euro;7.40 per pack</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Mavrogiannis Dairy</a></p>
+        <form action="#" method="post">
+          <label for="qty-feta">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-feta" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Feta cheese 400g">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-bread.svg" alt="Village bread 1kg" width="200" height="200">
+        <h2 class="card_title">Village bread 1kg</h2>
+        <p class="price_text">&euro;3.00 per loaf</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Stathis Village Bakery</a></p>
+        <form action="#" method="post">
+          <label for="qty-bread">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-bread" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Village bread 1kg">Add to basket</button>
+        </form>
+      </div>
+      <div class="main_border">
+        <img src="images/product-eggs.svg" alt="Free-range eggs (12)" width="200" height="200">
+        <h2 class="card_title">Free-range eggs (12)</h2>
+        <p class="price_text">&euro;4.30 per box</p>
+        <p class="muted_text">By <a href="member-producer-profile.html">Tsiakiris Free-Range Eggs</a></p>
+        <form action="#" method="post">
+          <label for="qty-eggs">Quantity</label>
+          <input class="quantity_input" type="number" id="qty-eggs" name="quantity" value="1" min="1">
+          <button class="main_btn" type="submit" aria-label="Add to basket: Free-range eggs (12)">Add to basket</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

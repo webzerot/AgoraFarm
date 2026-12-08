@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="index.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="login.html">Log in</a></li>
+      <li><a href="register.html" aria-current="page">Sign up</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>Create an account</h1>
+    <div class="main_border">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>I want to join as a</legend>
+          <label class="option_label"><input type="radio" name="role" value="member" checked> Member (buy products)</label>
+          <label class="option_label"><input type="radio" name="role" value="producer"> Producer (sell products)</label>
+          <label class="option_label"><input type="radio" name="role" value="transporter"> Transporter (deliver orders)</label>
+        </fieldset>
+
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="password">Password <span class="hint_text">(at least 8 characters)</span></label>
+        <input type="password" id="password" name="password" minlength="8" required>
+
+        <label for="password2">Confirm password</label>
+        <input type="password" id="password2" name="password2" minlength="8" required>
+
+        <fieldset>
+          <legend>Members only: delivery address</legend>
+          <label for="address">Street and number</label>
+          <input type="text" id="address" name="address">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city">
+        </fieldset>
+
+        <fieldset>
+          <legend>Producers only: farm details</legend>
+          <label for="farm">Farm or business name</label>
+          <input type="text" id="farm" name="farm">
+          <label for="farm_address">Farm address</label>
+          <input type="text" id="farm_address" name="farm_address">
+          <label for="about">What do you produce?</label>
+          <textarea id="about" name="about" rows="3"></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Transporters only: vehicle</legend>
+          <label for="vehicle">Vehicle type</label>
+          <select id="vehicle" name="vehicle">
+            <option value="">Choose...</option>
+            <option>Van</option>
+            <option>Small truck</option>
+            <option>Car</option>
+          </select>
+        </fieldset>
+
+        <label class="option_label"><input type="checkbox" name="terms" required> I accept the terms of use</label>
+
+        <button class="main_btn" type="submit">Create account</button>
+      </form>
+      <p>Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

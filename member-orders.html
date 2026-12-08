@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="member-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="member-dashboard.html">Home</a></li>
+      <li><a href="member-producers.html">Producers</a></li>
+      <li><a href="member-products.html">Products</a></li>
+      <li><a href="member-map.html">Map</a></li>
+      <li><a href="member-favorites.html">Favourites</a></li>
+      <li><a href="member-orders.html" aria-current="page">My orders</a></li>
+      <li><a href="member-account.html">Account</a></li>
+      <li><a href="member-cart.html">Basket</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>My orders</h1>
+
+    <div class="main_border">
+      <form action="#" method="get">
+        <label for="status">Show orders with status</label>
+        <select id="status" name="status">
+          <option>All</option>
+          <option>Pending</option>
+          <option>Ready</option>
+          <option>Picked up</option>
+          <option>Delivered</option>
+        </select>
+        <button class="main_btn" type="submit">Filter</button>
+      </form>
+    </div>
+
+    <div class="table_wrapper">
+      <table>
+        <caption>My orders, newest first</caption>
+        <thead>
+          <tr>
+            <th scope="col">Order</th>
+            <th scope="col">Date</th>
+            <th scope="col">Producer</th>
+            <th scope="col">Total</th>
+            <th scope="col">Status</th>
+            <th scope="col">Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>#1042</td><td>18 Nov 2026</td><td>Papadopoulos Family Farm</td><td>&euro;14.60</td><td><span class="status_tag status_ready">Ready</span></td><td><a href="member-order-detail.html" aria-label="View order #1042">View</a></td></tr>
+          <tr><td>#1031</td><td>9 Nov 2026</td><td>Pieria Honey Co.</td><td>&euro;21.30</td><td><span class="status_tag status_delivered">Delivered</span></td><td><a href="member-order-detail.html" aria-label="View order #1031">View</a></td></tr>
+          <tr><td>#1019</td><td>28 Oct 2026</td><td>Halkidiki Olive Grove</td><td>&euro;34.00</td><td><span class="status_tag status_delivered">Delivered</span></td><td><a href="member-order-detail.html" aria-label="View order #1019">View</a></td></tr>
+          <tr><td>#1004</td><td>14 Oct 2026</td><td>Mavrogiannis Dairy</td><td>&euro;18.80</td><td><span class="status_tag status_delivered">Delivered</span></td><td><a href="member-order-detail.html" aria-label="View order #1004">View</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>If an order is delivered you can <a href="member-review.html">write a review</a> for the producer.</p>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

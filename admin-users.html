@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Users | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="admin-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="admin-dashboard.html">Overview</a></li>
+      <li><a href="admin-users.html" aria-current="page">Users</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>All users</h1>
+
+    <div class="main_border">
+      <form action="#" method="get">
+        <label for="q">Search by name or email</label>
+        <input type="search" id="q" name="q">
+
+        <label for="role">Role</label>
+        <select id="role" name="role">
+          <option>All roles</option>
+          <option>Member</option>
+          <option>Producer</option>
+          <option>Transporter</option>
+        </select>
+
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          <option>All</option>
+          <option>Active</option>
+          <option>Blocked</option>
+        </select>
+
+        <button class="main_btn" type="submit">Filter</button>
+      </form>
+    </div>
+
+    <div class="table_wrapper">
+      <table>
+        <caption>Registered users</caption>
+        <thead>
+          <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Email</th>
+            <th scope="col">Role</th>
+            <th scope="col">Status</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maria Georgiou</td><td>maria@example.com</td><td>Member</td><td><span class="status_tag status_delivered">Active</span></td>
+            <td><a class="outline_btn" href="admin-user-block.html" aria-label="Block Maria Georgiou">Block</a></td>
+          </tr>
+          <tr>
+            <td>Papadopoulos Family Farm</td><td>farm@example.com</td><td>Producer</td><td><span class="status_tag status_delivered">Active</span></td>
+            <td><a class="outline_btn" href="admin-user-block.html" aria-label="Block Papadopoulos Family Farm">Block</a></td>
+          </tr>
+          <tr>
+            <td>Giorgos T.</td><td>giorgos@example.com</td><td>Transporter</td><td><span class="status_tag status_delivered">Active</span></td>
+            <td><a class="outline_btn" href="admin-user-block.html" aria-label="Block Giorgos T.">Block</a></td>
+          </tr>
+          <tr>
+            <td>Nikos P.</td><td>nikos@example.com</td><td>Member</td><td><span class="status_tag status_blocked">Blocked</span></td>
+            <td>
+              <form class="inline_form" action="#" method="post">
+                <button class="main_btn" type="submit" aria-label="Unblock Nikos P.">Unblock</button>
+              </form>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>

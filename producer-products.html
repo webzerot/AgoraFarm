@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My products | AgoraFarm</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <a class="brand_name" href="producer-dashboard.html">AgoraFarm</a>
+    <nav class="main_nav" aria-label="Main">
+    <ul>
+      <li><a href="producer-dashboard.html">Dashboard</a></li>
+      <li><a href="producer-orders.html">Pending orders</a></li>
+      <li><a href="producer-products.html" aria-current="page">My products</a></li>
+      <li><a href="producer-history.html">Order history</a></li>
+      <li><a href="producer-profile.html">Farm profile</a></li>
+      <li><a href="index.html">Log out</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main_content">
+<h1>My products</h1>
+    <a class="main_btn" href="producer-product-form.html">Add a new product</a>
+
+    <div class="table_wrapper">
+      <table>
+        <caption>Your products</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Category</th>
+            <th scope="col">Price</th>
+            <th scope="col">Stock</th>
+            <th scope="col">Status</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tomatoes</td><td>Vegetables</td><td>&euro;2.80 / kg</td><td>40 kg</td>
+            <td><span class="status_tag status_delivered">Available</span></td>
+            <td>
+              <a href="producer-product-form.html" aria-label="Edit tomatoes">Edit</a>
+              <form class="inline_form" action="#" method="post"><button class="outline_btn" type="submit" aria-label="Delete tomatoes">Delete</button></form>
+            </td>
+          </tr>
+          <tr>
+            <td>Peaches</td><td>Fruit</td><td>&euro;3.20 / kg</td><td>25 kg</td>
+            <td><span class="status_tag status_delivered">Available</span></td>
+            <td>
+              <a href="producer-product-form.html" aria-label="Edit peaches">Edit</a>
+              <form class="inline_form" action="#" method="post"><button class="outline_btn" type="submit" aria-label="Delete peaches">Delete</button></form>
+            </td>
+          </tr>
+          <tr>
+            <td>Cucumbers</td><td>Vegetables</td><td>&euro;1.90 / kg</td><td>0 kg</td>
+            <td><span class="status_tag status_blocked">Out of stock</span></td>
+            <td>
+              <a href="producer-product-form.html" aria-label="Edit cucumbers">Edit</a>
+              <form class="inline_form" action="#" method="post"><button class="outline_btn" type="submit" aria-label="Delete cucumbers">Delete</button></form>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site_footer">
+    <p>AgoraFarm &ndash; Farmer/Producer Marketplace prototype (SWE5307 Assessment 001). All names and data are fictional.</p>
+  </footer>
+</body>
+</html>
